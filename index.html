@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidade — Corretor de Redação</title>
+<style>
+  :root {
+    --verde-piscina: #3CC8B4;
+    --azul-bebe: #A7D8F0;
+    --fundo: #F5FBFA;
+    --texto: #1F2D2B;
+    --texto-suave: #4B5E5A;
+    --cartao: #FFFFFF;
+    --borda: #D9EDE9;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+  }
+
+  header {
+    background: linear-gradient(135deg, var(--verde-piscina), var(--azul-bebe));
+    padding: 48px 20px 56px;
+    text-align: center;
+    color: #0E3A34;
+  }
+
+  header img {
+    width: 84px;
+    height: 84px;
+    border-radius: 50%;
+    background: #ffffff;
+    padding: 8px;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+  }
+
+  header h1 {
+    margin: 16px 0 6px;
+    font-size: clamp(1.4rem, 4vw, 2.1rem);
+  }
+
+  header p {
+    margin: 0;
+    font-size: 1rem;
+    opacity: 0.85;
+  }
+
+  main {
+    max-width: 780px;
+    margin: -28px auto 60px;
+    padding: 0 20px;
+  }
+
+  .cartao {
+    background: var(--cartao);
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+    padding: 28px 30px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 10px rgba(60, 200, 180, 0.08);
+  }
+
+  .cartao h2 {
+    color: #1C8C7C;
+    font-size: 1.15rem;
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .cartao h2 .emoji { font-size: 1.2rem; }
+
+  .cartao p, .cartao li { color: var(--texto-suave); font-size: 0.97rem; }
+
+  .cartao ul { padding-left: 22px; margin: 10px 0; }
+
+  a { color: #1C8C7C; font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .aviso {
+    background: #FFF6E5;
+    border: 1px solid #F0D9A0;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.92rem;
+    color: #6B4E16;
+  }
+
+  .destaque {
+    background: #EAFBF7;
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 14px 0;
+    font-size: 0.92rem;
+  }
+
+  .rodape {
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 0.85rem;
+    margin-top: 30px;
+  }
+
+  .contato {
+    display: inline-block;
+    margin-top: 6px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <img src="coruja.png" alt="Logo Corretor de Redação">
+  <h1>Política de Privacidade</h1>
+  <p>Corretor de Redação — desenvolvido por Lenchoff</p>
+</header>
+
+<main>
+
+  <div class="cartao">
+    <h2><span class="emoji">🦉</span> Quem desenvolve o app</h2>
+    <p>
+      O Corretor de Redação é desenvolvido por <strong>Lenchoff</strong>.
+      Em caso de dúvidas sobre esta política ou sobre o funcionamento do app, entre em contato:
+    </p>
+    <p class="contato">✉️ lei.e.mente@outlook.com</p>
+  </div>
+
+  <div class="cartao">
+    <h2><span class="emoji">💻</span> Onde os dados ficam guardados</h2>
+    <p>
+      O Corretor de Redação é um programa que roda <strong>inteiramente no computador do usuário</strong> —
+      não existe um servidor central do app nem um banco de dados na nuvem controlado pelo desenvolvedor.
+    </p>
+    <p>
+      Nomes de alunos, matrículas (ou CPF, se usado), temas de redação, notas e os arquivos das próprias
+      redações ficam salvos <strong>somente no computador onde o programa está instalado</strong>, na pasta:
+    </p>
+    <div class="destaque">
+      📁 <code>Documentos\Corretor de Redacao</code>
+    </div>
+    <p>
+      O desenvolvedor <strong>não recebe, não coleta e não tem acesso</strong> a nenhum desses dados.
+      O app também <strong>não usa rastreamento, não exibe anúncios e não faz qualquer tipo de análise
+      de uso (analytics)</strong> — nada do que acontece dentro do programa é enviado para fora do
+      computador do usuário, exceto a correção por Inteligência Artificial, explicada abaixo.
+    </p>
+  </div>
+
+  <div class="cartao">
+    <h2><span class="emoji">🤖</span> Correção por Inteligência Artificial (Google Gemini)</h2>
+    <p>
+      Quando o professor opta por corrigir uma redação com IA, a <strong>imagem da folha de redação</strong>
+      é enviada ao serviço Google Gemini, usando a <strong>chave de API do próprio usuário</strong>
+      (criada gratuitamente pelo próprio usuário em aistudio.google.com — o Google AI Studio).
+    </p>
+    <p>
+      Esse envio é feito diretamente do computador do usuário para o Google, e fica sujeito aos termos
+      de uso e à política de privacidade do próprio Google, não do desenvolvedor do Corretor de Redação:
+    </p>
+    <ul>
+      <li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener">Termos de Uso da API do Gemini</a></li>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a></li>
+    </ul>
+    <div class="aviso">
+      ⚠️ <strong>Atenção:</strong> conforme os termos do Google, no uso <strong>gratuito</strong> da API,
+      os dados enviados podem ser usados pelo Google para melhorar seus produtos. Por isso, recomendamos:
+      <ul>
+        <li>Não colocar dados sensíveis no texto das redações;</li>
+        <li>Preferir o uso de <strong>matrícula ou código</strong> do aluno em vez de CPF, sempre que possível.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cartao">
+    <h2><span class="emoji">🔑</span> Chave de API</h2>
+    <p>
+      A chave de API do Google Gemini cadastrada pelo usuário fica guardada de forma protegida no
+      <strong>cofre de senhas (credenciais) do próprio Windows</strong>, no computador onde o app está
+      instalado — ela nunca é enviada ao desenvolvedor, nem fica salva junto com o banco de dados do app.
+    </p>
+  </div>
+
+  <div class="cartao">
+    <h2><span class="emoji">⚖️</span> LGPD — Responsabilidade da escola/professor</h2>
+    <p>
+      O Corretor de Redação é uma ferramenta de apoio ao trabalho pedagógico. A <strong>escola ou o
+      professor</strong> que utiliza o app é o <strong>responsável (controlador)</strong>, perante a
+      Lei Geral de Proteção de Dados (LGPD), pelos dados pessoais dos seus alunos tratados através dele.
+    </p>
+    <p>
+      Isso inclui o dever de <strong>informar os alunos e/ou seus responsáveis</strong> de que as redações
+      podem passar por um processo de correção assistida por Inteligência Artificial. Para ajudar nisso,
+      o próprio app pede uma <strong>confirmação explícita do professor</strong> antes do primeiro envio
+      de redações para correção por IA em cada uso.
+    </p>
+  </div>
+
+  <div class="rodape">
+    <p>Última atualização: dezembro de 2026</p>
+  </div>
+
+</main>
+
+</body>
+</html>
